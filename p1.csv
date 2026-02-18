@@ -1,0 +1,6 @@
+Date,Product,Category,Amount,Status,,,
+1/1/2024,Laptop,Tech,1200,Paid,,,
+1/2/2024,Phone,Tech,800,Pending,,Row Labels,Sum of Amount
+1/3/2024,Desk Chair,Office,150,Paid,,Office,150
+1/4/2024,Monitor,Tech,500,Paid,,Tech,2525
+1/5/2024,Mouse,Tech,25,Paid,,Grand Total,2675
